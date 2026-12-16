@@ -1,0 +1,19 @@
+.slcf7-closed-notice,
+.slcf7-redirect-notice {
+	padding: 16px 20px;
+	margin: 16px 0;
+	border: 1px solid #e2e8f0;
+	border-left: 4px solid #d97706;
+	background-color: #fffbeb;
+	color: #1f2937;
+	border-radius: 4px;
+}
+
+.slcf7-closed-notice p:last-child,
+.slcf7-redirect-notice p:last-child {
+	margin-bottom: 0;
+}
+
+.slcf7-slot-select option:disabled {
+	color: #9ca3af;
+}
